@@ -12,11 +12,11 @@
   const META = {
     en: {
       title: 'Truth Consulting — Just Ask, We Answer',
-      desc: 'A repair shop, but for questions. Eyes, phones, computers, servers, software, AI. Short answers, quoted first, from 10 CNY. If we can\'t help, you don\'t pay.',
+      desc: 'A repair shop, but for questions. Myopia, phones, computers, servers, software, AI, IELTS and TOEFL, visas and travel. Short answers, quoted first, from 10 CNY. If we can\'t help, you don\'t pay.',
     },
     zh: {
       title: '求真咨询 Truth Consulting — 问就是了，我们来答',
-      desc: '一家维修店，只不过修的是问题。眼睛、手机、电脑、服务器、软件、AI。短回答，先报价，10 元起。帮不上，不收钱。',
+      desc: '一家维修店，只不过修的是问题。近视、手机、电脑、服务器、软件、AI、雅思托福、签证与出行。短回答，先报价，10 元起。帮不上，不收钱。',
     },
   };
 
@@ -54,7 +54,7 @@
     'ticket.stamp': '已付',
 
     'free.eyebrow': '付费之前，先免费看',
-    'free.title': '我们知道的东西，大部分早就免费放出来了。',
+    'free.title': '我们知道的东西，<br>大部分早就免费放出来了。',
     'free.sub': '不用注册，没有付费墙。读、看、问，随你——然后你再决定要不要找个真人。',
     'free.badge': '完全免费',
 
@@ -66,7 +66,7 @@
       '一半的价值在于把问题说清楚，而这一半是免费的。',
 
     'prices.eyebrow': '价格',
-    'prices.title': '十块到一千，就这么简单。',
+    'prices.title': '十块到三千，就这么简单。',
     'prices.sub': '决定价格的就两件事：要花多久，有多难。开工前先给你报价，报多少就付多少。价格以人民币计。',
     'prices.n1.t': '先报价，不搞意外。',
     'prices.n1.d': '复杂活儿先给书面固定报价。如果比预想的简单，就按更低一档收。',
@@ -79,6 +79,7 @@
     'who.eyebrow': '谁在回答',
     'who.title': '我，和我的实习生——都由我审过。',
     'who.sub': '每条回答到你手上之前都被检查过。简单交代一下你在跟谁说话：',
+    'who.name': '李智维',
     'who.role': '创始人 · 广州',
 
     'why.eyebrow': '一个合理的问题',
@@ -119,12 +120,12 @@
       href: 'https://lzwjava.com',
       domain: 'lzwjava.com',
       name: { en: 'Blog & notes', zh: '博客与笔记' },
-      stat: '400+',
+      stat: '15,000+',
       cap: {
-        en: 'original posts, plus 15,000+ notes — twelve years of writing it down.',
-        zh: '篇原创文章，另有 15,000+ 条笔记——十二年，一直写下来。',
+        en: 'notes, plus 400+ original posts.',
+        zh: '条笔记，另有 400+ 篇原创文章。',
       },
-      cta: { en: 'Start reading', zh: '去读' },
+      cta: { en: 'Read', zh: '去读' },
     },
     {
       icon: '▶️',
@@ -133,10 +134,22 @@
       name: { en: 'YouTube', zh: 'YouTube' },
       stat: '20+',
       cap: {
-        en: 'videos — building, fixing, explaining out loud.',
-        zh: '个视频——边搭边修边讲。',
+        en: 'videos: building, fixing, explaining.',
+        zh: '个视频：边搭、边修、边讲。',
       },
       cta: { en: 'Watch', zh: '去看' },
+    },
+    {
+      icon: '📡',
+      href: 'https://funlive.io/#/lives',
+      domain: 'funlive.io',
+      name: { en: 'FunLive', zh: 'FunLive 直播' },
+      stat: '150+',
+      cap: {
+        en: 'live sessions and replays, free to watch.',
+        zh: '场直播和回放，免费看。',
+      },
+      cta: { en: 'Tune in', zh: '去看直播' },
     },
     {
       icon: '🐳',
@@ -155,10 +168,10 @@
       href: 'https://github.com/lzwjava',
       domain: 'github.com/lzwjava',
       name: { en: 'GitHub', zh: 'GitHub' },
-      stat: '100+',
+      stat: '150+',
       cap: {
-        en: 'open-source projects. Free to clone, read, break.',
-        zh: '个开源项目。随便克隆、随便读、随便改坏。',
+        en: 'open-source projects, free to clone.',
+        zh: '个开源项目，随便克隆。',
       },
       cta: { en: 'Browse code', zh: '看代码' },
     },
@@ -169,8 +182,8 @@
       name: { en: 'DeepWiki', zh: 'DeepWiki' },
       stat: { en: 'Ask', zh: '问它' },
       cap: {
-        en: 'the whole blog as an AI you can question — no appointment needed.',
-        zh: '整个博客变成一个能追问的 AI——不用预约。',
+        en: 'the whole blog, as an AI you can question.',
+        zh: '整个博客变成一个能追问的 AI。',
       },
       cta: { en: 'Ask it anything', zh: '问到底' },
     },
@@ -179,7 +192,7 @@
   const CATEGORIES = [
     {
       id: 'eyes', icon: '👓',
-      name: { en: 'Eyes', zh: '眼睛' },
+      name: { en: 'Myopia', zh: '近视' },
       items: [
         { en: 'My prescription went from -3.00 to -4.50 in a year — why?', zh: '一年里度数从 300 涨到 450，为什么？' },
         { en: 'My glasses feel too strong when I work on a screen all day.', zh: '对着屏幕工作一天，眼镜就觉得太冲。' },
@@ -311,6 +324,49 @@
       ],
     },
     {
+      id: 'english', icon: '🗣',
+      name: { en: 'English & exams', zh: '英语与考试' },
+      desc: {
+        en: 'IELTS, TOEFL, TOEIC — and the boring daily habits that move the score.',
+        zh: '雅思、托福、托业——还有那些真正能提分的日常笨功夫。',
+      },
+      items: [
+        { en: "I'm stuck at IELTS 6.0. What actually moves me to 6.5?", zh: '雅思卡在 6 分，怎么才能上 6.5？' },
+        { en: 'IELTS or TOEFL — which is easier for a Chinese candidate?', zh: '雅思和托福，中国考生考哪个更容易？' },
+        { en: 'IELTS scoring: where exactly do I lose that half band?', zh: '雅思算分，那半分到底丢在哪？' },
+        { en: "What's the right answer order in IELTS reading?", zh: '雅思阅读，答题顺序怎么排？' },
+        { en: 'Which TOEFL writing topics actually show up?', zh: '托福写作，真正会考的是哪些题？' },
+        { en: 'How do I register for IELTS or TOEFL in Guangzhou?', zh: '在广州怎么报名雅思和托福？' },
+        { en: 'Is TOEIC enough, or do I still need TOEFL?', zh: '有托业够用吗，还是得考托福？' },
+        { en: 'Can AI grade my IELTS writing, or is it just flattery?', zh: '让 AI 改雅思作文，是真有用还是只会夸我？' },
+        { en: 'Why do subtitles make my listening worse?', zh: '看字幕为什么反而听不进去？' },
+        { en: 'How many hours does it really take to learn a language?', zh: '学一门语言，到底要多少小时？' },
+        { en: 'Is my old English certificate worth anything now?', zh: '以前的英语证书，现在还有用吗？' },
+        { en: 'What English habits survive a busy week?', zh: '忙起来以后，哪些英语习惯还留得下？' },
+      ],
+    },
+    {
+      id: 'visas', icon: '🛂',
+      name: { en: 'Visas & travel', zh: '签证与出行' },
+      desc: {
+        en: 'Paperwork with real consequences. We read the rules, you keep your trip.',
+        zh: '一步错就要重来的那种材料。规则我们看，行程你保住。',
+      },
+      items: [
+        { en: 'Hong Kong: do I need a new permit, or just an endorsement?', zh: '去香港，是要办通行证，还是只要签注？' },
+        { en: 'My Hong Kong travel permit is lost. How do I replace it?', zh: '港澳通行证丢了，怎么补办？' },
+        { en: 'Guangzhou self-service machines: can I renew an endorsement the same day?', zh: '广州自助机，签注当天能续好吗？' },
+        { en: 'US B1/B2 on a Chinese passport: what actually gets you refused?', zh: '中国护照办美国 B1/B2，到底什么情况会被拒？' },
+        { en: 'B1/B2 refused under 214(b) — reapply, or switch to F-1?', zh: 'B1/B2 被 214(b) 拒了，是重申还是改走 F-1？' },
+        { en: 'HK QMAS (优才): can I apply without a job offer?', zh: '香港优才（QMAS），没有 offer 能申请吗？' },
+        { en: 'QMAS scoring: which of the two routes am I actually in?', zh: '优才打分，综合计分和成就计分我该走哪条？' },
+        { en: 'Which documents get a QMAS application rejected?', zh: '优才申请一般栽在哪些材料上？' },
+        { en: 'Schengen: which country do I apply to, and how early?', zh: '申根签证递哪个国家、要提前多久？' },
+        { en: 'Vietnam, Singapore, Philippines on a Chinese passport — e-visa or on arrival?', zh: '中国护照去越南、新加坡、菲律宾，电子签还是落地签？' },
+        { en: 'UK worker visa or Canada study permit — is my profile realistic?', zh: '英国工签、加拿大留学签，我的条件现实吗？' },
+      ],
+    },
+    {
       id: 'life', icon: '🌤',
       name: { en: 'Everyday digital life', zh: '日常数字生活' },
       items: [
@@ -365,8 +421,8 @@
       },
     },
     {
-      price: '300–1000',
-      usd: '≈ $42–140',
+      price: '300–3000',
+      usd: '≈ $42–420',
       name: { en: 'Hard or long', zh: '难活、长活' },
       desc: {
         en: 'Half-day scale work: hardware-level troubleshooting, data recovery attempts, GPU and driver surgery, AI and model work, single-board computers, or an on-site visit in Guangzhou.',
@@ -404,7 +460,7 @@
     {
       label: { en: 'Accountability', zh: '责任' },
       bot: { en: 'None', zh: '没有' },
-      us: { en: 'A human signs off on every answer', zh: '每条回答都由人签字确认' },
+      us: { en: 'A human checks every answer', zh: '每条回答都由人确认' },
     },
     {
       label: { en: 'Local context', zh: '本地语境' },
@@ -488,8 +544,8 @@
     {
       k: { en: 'Study', zh: '在读' },
       v: {
-        en: 'Master\u2019s student in Computer Systems and Engineering at California Science and Technology University (CSTU), online program.',
-        zh: '加州科技大学（CSTU）计算机系统与工程硕士在读，线上项目。',
+        en: 'Master\u2019s student in Computer Systems and Engineering at California Science and Technology University (CSTU), online program. Also spent a year at Beijing Forestry University.',
+        zh: '加州科技大学（CSTU）计算机系统与工程硕士在读，线上项目；也曾在北京林业大学读过一年。',
       },
     },
     {
@@ -515,6 +571,25 @@
     },
   ];
 
+  const WHO_LINKS = [
+    {
+      href: 'https://lzwjava.com/portfolio-zh',
+      label: { en: 'Software portfolio', zh: '软件作品集' },
+    },
+    {
+      href: 'https://lzwjava.com/resume-zh',
+      label: { en: 'Résumé', zh: '简历' },
+    },
+    {
+      href: 'https://lzwjava.com/ai-portfolio-zh',
+      label: { en: 'AI portfolio', zh: 'AI 作品集' },
+    },
+    {
+      href: 'https://lzwjava.com/life-portfolio-zh',
+      label: { en: 'Life portfolio', zh: '人生作品集' },
+    },
+  ];
+
   const SCOPE = [
     {
       t: { en: 'Mainland China', zh: '中国大陆' },
@@ -533,8 +608,8 @@
     {
       t: { en: 'Everywhere', zh: '任何地方' },
       d: {
-        en: 'We don\u2019t take work that requires breaking a law, a licence, or someone else\u2019s systems. If a request falls outside this scope, we say so and decline.',
-        zh: '需要违法、违反许可，或者动别人系统的活，我们不接。超出范围，我们会直接说明并拒绝。',
+        en: 'We don\u2019t take work that requires breaking a law, a licence, or someone else\u2019s systems. If a request falls outside this scope, we say so and decline. And we don\u2019t promise outcomes — not a visa, not a score, not a job.',
+        zh: '需要违法、违反许可，或者动别人系统的活，我们不接。超出范围，我们会直接说明并拒绝。我们也不承诺结果——签证、分数、工作，都不承诺。',
       },
     },
   ];
@@ -559,6 +634,9 @@
     { en: 'which model fits this GPU', zh: '这块显卡能跑多大的模型' },
     { en: 'Windows Update stuck', zh: 'Windows 更新卡住' },
     { en: 'where do I even start with AI', zh: 'AI 到底从哪开始学' },
+    { en: 'IELTS stuck at band 6', zh: '雅思卡在 6 分' },
+    { en: 'B1/B2 refused under 214(b)', zh: 'B1/B2 被 214(b) 拒了' },
+    { en: 'QMAS without a job offer', zh: '优才没有 offer 能申吗' },
   ];
 
   /* ------------------------------------------------------------------ *
@@ -576,55 +654,29 @@
     $('#marquee').innerHTML = group() + group();
   }
 
-  const expanded = new Set();
-
   function renderCategories(lang) {
-    const grid = $('#category-grid');
-    grid.innerHTML = CATEGORIES.map((c) => {
-      const [head, rest] = [c.items.slice(0, 4), c.items.slice(4)];
-      const list = (arr) =>
-        arr.map((q) => `<li>${t(q, lang)}</li>`).join('');
-      const open = expanded.has(c.id) ? ' open' : '';
-      const more = rest.length
-        ? `<ul class="more">${list(rest)}</ul>
-           <button type="button" class="more-btn" data-more="${c.id}">
-             +${rest.length} more
-           </button>`
-        : '';
-      return `
-        <article class="card${open}" data-cat="${c.id}">
+    $('#category-grid').innerHTML = CATEGORIES.map((c) => `
+        <article class="card" data-cat="${c.id}">
           <div class="card-head">
             <span class="card-icon" aria-hidden="true">${c.icon}</span>
             <h3 class="card-title">${t(c.name, lang)}</h3>
             <span class="card-count">${c.items.length}</span>
           </div>
           ${c.desc ? `<p class="card-desc">${t(c.desc, lang)}</p>` : ''}
-          <ul>${list(head)}</ul>
-          ${more}
-        </article>`;
-    }).join('');
-
-    // "+N more" label is language-specific
-    $$('.more-btn', grid).forEach((b) => {
-      const card = b.closest('.card');
-      const n = $('.more', card).children.length;
-      b.textContent = lang === 'zh' ? `还有 ${n} 条 · 展开` : `${n} more · show`;
-    });
+          <ul>${c.items.map((q) => `<li>${t(q, lang)}</li>`).join('')}</ul>
+        </article>`).join('');
   }
 
   function renderFree(lang) {
     $('#free-grid').innerHTML = FREE.map((f) => `
-      <a class="free-card" href="${f.href}" target="_blank" rel="noopener">
-        <span class="free-top">
-          <span class="free-icon" aria-hidden="true">${f.icon}</span>
-          <span class="free-name">${t(f.name, lang)}</span>
+      <a class="free-item" href="${f.href}" target="_blank" rel="noopener">
+        <span class="free-name">
+          <span class="free-icon" aria-hidden="true">${f.icon}</span>${t(f.name, lang)}
         </span>
         <span class="free-stat">${t(f.stat, lang)}</span>
         <span class="free-cap">${t(f.cap, lang)}</span>
-        <span class="free-foot">
-          <span class="free-domain">${f.domain}</span>
-          <span class="free-cta">${t(f.cta, lang)} <span aria-hidden="true">↗</span></span>
-        </span>
+        <span class="free-go">${f.domain} <span aria-hidden="true">↗</span></span>
+        <span class="sr-only">— ${t(f.cta, lang)}</span>
       </a>`).join('');
   }
 
@@ -648,6 +700,14 @@
   function renderWho(lang) {
     $('#who-list').innerHTML = WHO.map((w) => `
       <li><b>${t(w.k, lang)}</b><span>${t(w.v, lang)}</span></li>`).join('');
+
+    $('#who-links').innerHTML = WHO_LINKS.map((l) => `
+      <li>
+        <a href="${l.href}" target="_blank" rel="noopener">
+          <span>${t(l.label, lang)}</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>`).join('');
   }
 
   function renderCompare(lang) {
@@ -748,14 +808,6 @@
     $$('.lang-btn').forEach((b) =>
       b.addEventListener('click', () => setLang(b.dataset.lang))
     );
-
-    $('#category-grid').addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-more]');
-      if (!btn) return;
-      const card = btn.closest('.card');
-      card.classList.add('open');
-      expanded.add(card.dataset.cat);
-    });
 
     const copyBtn = $('#copy-wechat');
     const status = $('#copy-status');

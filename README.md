@@ -48,6 +48,7 @@ Vercel, S3, or a plain Nginx directory. Nothing to compile.
 | The "chatbot vs us" table | `COMPARE` |
 | "Why us" cards | `WHY` |
 | Steps, scope, bio | `STEPS`, `SCOPE`, `WHO` |
+| Free resources strip (blog, YouTube, Weibo, GitHub, DeepWiki) | `FREE` |
 | Ticker items | `TICKER` |
 
 Every list item is `{ en: '…', zh: '…' }` — change both sides and reload.

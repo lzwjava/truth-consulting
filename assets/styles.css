@@ -277,39 +277,36 @@ h1 .hl {
 }
 
 .free-grid {
-  display: grid; gap: 14px; margin-top: 32px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 196px), 1fr));
+  display: grid; gap: 22px; margin-top: 34px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
-.free-card {
-  display: flex; flex-direction: column; gap: 8px;
-  padding: 18px; border-radius: 16px; text-decoration: none;
-  background: var(--card); border: 1px solid var(--line);
-  box-shadow: var(--shadow);
-  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+@media (max-width: 1020px) { .free-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .free-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 400px) { .free-grid { grid-template-columns: 1fr; } }
+.free-item {
+  display: flex; flex-direction: column; gap: 5px;
+  padding-top: 14px; border-top: 2px solid var(--line);
+  text-decoration: none;
+  transition: border-color .18s ease;
 }
-.free-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-  box-shadow: 0 14px 30px -18px color-mix(in srgb, var(--accent) 60%, transparent);
-}
-.free-top { display: flex; align-items: center; gap: 8px; }
-.free-icon { font-size: 1rem; line-height: 1; }
+.free-item:hover { border-top-color: var(--accent); }
+.free-item:hover .free-stat { color: var(--accent); }
 .free-name {
-  font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  display: flex; align-items: center; gap: 7px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase;
   color: var(--muted);
 }
+.free-icon { font-size: .95rem; line-height: 1; }
 .free-stat {
-  font-size: 1.85rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.1;
+  font-size: 1.9rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.05;
   font-variant-numeric: tabular-nums;
+  transition: color .18s ease;
 }
-.free-card:hover .free-stat { color: var(--accent); }
 .free-cap { font-size: .82rem; color: var(--ink-soft); flex: 1; line-height: 1.45; }
-.free-foot {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
-  margin-top: 6px; padding-top: 10px; border-top: 1px dashed var(--line);
+.free-go {
+  margin-top: 8px; font-family: var(--mono); font-size: .66rem;
+  color: var(--accent); overflow-wrap: anywhere;
 }
-.free-domain { font-family: var(--mono); font-size: .66rem; color: var(--muted); overflow-wrap: anywhere; }
-.free-cta { font-size: .74rem; font-weight: 700; color: var(--accent); white-space: nowrap; }
 
 /* ---------- problem cards ---------- */
 .cards {
@@ -344,15 +341,6 @@ h1 .hl {
   content: ""; position: absolute; left: 0; top: .62em;
   width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .7;
 }
-
-.card .more { display: none; }
-.card.open .more { display: block; }
-.more-btn {
-  margin-top: 4px; border: 0; background: transparent; cursor: pointer;
-  font-size: .8rem; font-weight: 700; color: var(--accent); padding: 4px 0;
-  border-bottom: 1px dashed color-mix(in srgb, var(--accent) 45%, transparent);
-}
-.card.open .more-btn { display: none; }
 
 .footnote {
   margin-top: 34px; padding: 18px 22px; font-size: .9rem; color: var(--ink-soft);
@@ -409,7 +397,21 @@ h1 .hl {
 
 /* ---------- who ---------- */
 .who-grid { margin-top: 36px; display: grid; gap: 26px; grid-template-columns: 280px minmax(0, 1fr); align-items: start; }
+.who-aside { display: flex; flex-direction: column; gap: 20px; }
 .who-big { display: flex; align-items: center; gap: 14px; }
+
+.who-links { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.who-links li:last-child a { border-bottom: 0; }
+.who-links a {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 0; font-size: .87rem; font-weight: 600;
+  color: var(--ink-soft); text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+.who-links a { padding-left: 6px; padding-right: 6px; margin: 0 -6px; }
+.who-links a:hover { color: var(--accent); background: var(--accent-soft); }
+.who-links .arrow { color: var(--muted); font-size: .82rem; transition: transform .16s ease, color .16s ease; }
+.who-links a:hover .arrow { color: var(--accent); transform: translate(2px, -2px); }
 .avatar {
   width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center;
   background: var(--accent); color: #fff; font-size: 1.5rem; font-weight: 800;

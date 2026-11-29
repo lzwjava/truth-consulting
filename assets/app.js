@@ -146,9 +146,10 @@
       name: { en: 'FunLive', zh: 'FunLive 直播' },
       stat: '150+',
       cap: {
-        en: 'live sessions and replays, free to watch.',
-        zh: '场直播和回放，免费看。',
+        en: 'live sessions and replays — partly free to watch.',
+        zh: '场直播和回放，部分免费看。',
       },
+      note: { en: 'GitHub login supported', zh: '支持 GitHub 登录' },
       cta: { en: 'Tune in', zh: '去看直播' },
     },
     {
@@ -675,6 +676,7 @@
         </span>
         <span class="free-stat">${t(f.stat, lang)}</span>
         <span class="free-cap">${t(f.cap, lang)}</span>
+        ${f.note ? `<span class="free-note">${t(f.note, lang)}</span>` : ''}
         <span class="free-go">${f.domain} <span aria-hidden="true">↗</span></span>
         <span class="sr-only">— ${t(f.cta, lang)}</span>
       </a>`).join('');

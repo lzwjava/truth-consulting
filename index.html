@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truth Consulting 求真咨询 — Just Ask, We Answer</title>
+<meta name="description" content="A repair shop, but for questions. Eyes, phones, computers, servers, software, AI. Short answers, quoted first, from 10 CNY. If we can't help, you don't pay.">
+<meta name="theme-color" content="#fdfaf4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12100d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:title" content="Truth Consulting 求真咨询 — Just Ask, We Answer">
+<meta property="og:description" content="A repair shop, but for questions. Short answers, quoted first, from 10 CNY.">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Truth Consulting 求真咨询">
+      <span class="brand-mark" aria-hidden="true">求</span>
+      <span class="brand-text">
+        <strong data-i18n="brand.name">Truth Consulting</strong>
+        <em data-i18n="brand.tag">Just ask, we answer</em>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#free" data-i18n="nav.free">Free</a>
+      <a href="#problems" data-i18n="nav.problems">Problems</a>
+      <a href="#prices" data-i18n="nav.prices">Prices</a>
+      <a href="#who" data-i18n="nav.who">Who answers</a>
+      <a href="#why" data-i18n="nav.why">Why us</a>
+      <a href="#ask" data-i18n="nav.ask">How to ask</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language / 语言">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh">中文</button>
+      </div>
+      <a class="btn btn-sm" href="#ask" data-i18n="nav.cta">Ask a question</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.badge">A repair shop — but for questions</p>
+        <h1>
+          <span class="line" data-i18n="hero.t1">Just ask.</span>
+          <span class="line hl" data-i18n="hero.t2">We answer.</span>
+        </h1>
+        <p class="lede" data-i18n="hero.sub">
+          Your eyes get worse every year. The laptop fan never stops. Docker won't start,
+          git history is gone, CUDA says out of memory. Someone should look at it and say,
+          in plain words, what's actually wrong.
+        </p>
+        <div class="hero-cta">
+          <a class="btn" href="#ask" data-i18n="hero.cta1">Ask on WeChat</a>
+          <a class="btn btn-ghost" href="https://wa.me/8613261630925" target="_blank" rel="noopener" data-i18n="hero.cta2">WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:lzwjava@gmail.com" data-i18n="hero.cta3">Email us</a>
+        </div>
+        <ul class="hero-points">
+          <li data-i18n="hero.p1">From 10 CNY</li>
+          <li data-i18n="hero.p2">Quoted first</li>
+          <li data-i18n="hero.p3">No luck, no charge</li>
+        </ul>
+      </div>
+
+      <aside class="ticket" aria-hidden="true">
+        <div class="ticket-top">
+          <span class="ticket-label" data-i18n="ticket.label">No. 0001</span>
+          <span class="ticket-dots"></span>
+        </div>
+        <div class="ticket-price">
+          <span class="currency">¥</span>10
+        </div>
+        <p class="ticket-desc" data-i18n="ticket.desc">One short question.<br>One short answer.</p>
+        <div class="ticket-rule"></div>
+        <p class="ticket-note" data-i18n="ticket.note">Text only · usually within a day</p>
+        <div class="ticket-stamp" data-i18n="ticket.stamp">PAID</div>
+      </aside>
+    </div>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track" id="marquee"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-free" id="free">
+    <div class="container">
+      <div class="free-head">
+        <div>
+          <p class="eyebrow" data-i18n="free.eyebrow">Free, before you pay</p>
+          <h2 data-i18n="free.title">Most of what we know is already out there, for nothing.</h2>
+          <p class="section-sub" data-i18n="free.sub">
+            No signup, no paywall. Read it, watch it, ask it — then decide whether you still need a human.
+          </p>
+        </div>
+        <span class="free-badge" data-i18n="free.badge">100% free</span>
+      </div>
+      <div class="free-grid" id="free-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="problems">
+    <div class="container">
+      <p class="eyebrow" data-i18n="problems.eyebrow">The counter list</p>
+      <h2 data-i18n="problems.title">What people bring in</h2>
+      <p class="section-sub" data-i18n="problems.sub">
+        Most arrive with something small and annoying that has been sitting there for months.
+      </p>
+      <div class="cards" id="category-grid"></div>
+      <p class="footnote" data-i18n="problems.note">
+        This list is not exhaustive. If your problem isn't here, it still counts — bring it.
+        Half the value is in naming the problem correctly, and that part is free.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="prices">
+    <div class="container">
+      <p class="eyebrow" data-i18n="prices.eyebrow">Prices</p>
+      <h2 data-i18n="prices.title">Ten to a thousand yuan. That's it.</h2>
+      <p class="section-sub" data-i18n="prices.sub">
+        Two things decide where you land: how long it takes, and how hard it is.
+        You get a quote before we start, and the quote is what you pay.
+        Prices are in CNY — dollar figures are approximate, for reference only.
+      </p>
+      <div class="price-menu" id="price-grid"></div>
+      <div class="pricenotes">
+        <div class="pricenote">
+          <strong data-i18n="prices.n1.t">Quoted first, never a surprise.</strong>
+          <span data-i18n="prices.n1.d">Complex jobs start with a fixed quote in writing. If it turns out simpler than expected, you pay the lower band.</span>
+        </div>
+        <div class="pricenote">
+          <strong data-i18n="prices.n2.t">On-site in Guangzhou from 300 CNY.</strong>
+          <span data-i18n="prices.n2.d">Travel included inside the city. Devices included: phones, laptops, servers, routers, NAS, consoles, cameras, GPUs — same bands, same rules.</span>
+        </div>
+        <div class="pricenote">
+          <strong data-i18n="prices.n3.t">If we can't help, you don't pay.</strong>
+          <span data-i18n="prices.n3.d">In any band. No exceptions, no small print.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="who">
+    <div class="container">
+      <p class="eyebrow" data-i18n="who.eyebrow">Who answers</p>
+      <h2 data-i18n="who.title">Me, and my interns — under my review.</h2>
+      <p class="section-sub" data-i18n="who.sub">
+        Every answer is checked before it reaches you. So you know who you're talking to:
+      </p>
+      <div class="who-grid">
+        <div class="who-big">
+          <div class="avatar">Z</div>
+          <div>
+            <p class="who-name">lzwjava</p>
+            <p class="who-role" data-i18n="who.role">Founder · Guangzhou</p>
+          </div>
+        </div>
+        <ul class="who-list" id="who-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="why">
+    <div class="container">
+      <p class="eyebrow" data-i18n="why.eyebrow">Fair question</p>
+      <h2 data-i18n="why.title">Why not just ask ChatGPT?</h2>
+      <p class="section-sub" data-i18n="why.sub">
+        Often you should — for a definition, a first draft, a generic snippet. We're for the cases
+        where that already failed.
+      </p>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr-only">Compare</span></th>
+              <th scope="col" data-i18n="why.col1">A chatbot</th>
+              <th scope="col" class="us" data-i18n="why.col2">Us</th>
+            </tr>
+          </thead>
+          <tbody id="compare-body"></tbody>
+        </table>
+      </div>
+      <ul class="why-points" id="why-points"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="ask">
+    <div class="container">
+      <p class="eyebrow" data-i18n="ask.eyebrow">How to ask</p>
+      <h2 data-i18n="ask.title">Bring the problem. We'll take a look.</h2>
+      <div class="steps" id="steps"></div>
+
+      <div class="contact-card">
+        <div class="contact-copy">
+          <h3 data-i18n="ask.contact.title">Send it in. Two minutes.</h3>
+          <p data-i18n="ask.contact.sub">
+            We reply with a short answer and a price. You decide.
+          </p>
+          <ul class="contact-meta">
+            <li data-i18n="ask.contact.m1">WeChat, WhatsApp, Tencent Meeting, Zoom, Google Meet, phone — whichever you already have open.</li>
+            <li data-i18n="ask.contact.m2">Screen sharing works with all of them. Share your computer, phone or tablet and we see exactly what you see.</li>
+          </ul>
+        </div>
+        <div class="contact-lines">
+          <div class="cline">
+            <span class="clabel" data-i18n="ask.contact.wechat">WeChat</span>
+            <button type="button" class="cid" id="copy-wechat" data-copy="lzwjava">
+              <span>lzwjava</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/></svg>
+            </button>
+            <span class="cval" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+          <div class="cline">
+            <span class="clabel" data-i18n="ask.contact.whatsapp">WhatsApp</span>
+            <a class="cid" href="https://wa.me/8613261630925" target="_blank" rel="noopener">+86 132 6163 0925</a>
+          </div>
+          <div class="cline">
+            <span class="clabel" data-i18n="ask.contact.phone">Phone</span>
+            <a class="cid" href="tel:+8613261630925">+86 132 6163 0925</a>
+          </div>
+          <div class="cline">
+            <span class="clabel" data-i18n="ask.contact.email">Email</span>
+            <a class="cid" href="mailto:lzwjava@gmail.com">lzwjava@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section scope" id="scope">
+    <div class="container">
+      <p class="eyebrow" data-i18n="scope.eyebrow">Scope and compliance</p>
+      <h2 data-i18n="scope.title">What we say yes to — and what we don't.</h2>
+      <div class="scope-grid" id="scope-grid"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">求</span>
+      <div>
+        <strong data-i18n="brand.name">Truth Consulting</strong>
+        <p data-i18n="footer.legal">
+          The to-C brand of Zhiwei DeepComputing (Guangzhou Zhiwei DeepCompute Information Technology Co.).
+          Delivered from Guangzhou, by me and my interns.
+        </p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="https://lzwjava.github.io/ai-course-en" data-i18n="footer.course1">AI Course: Neural Networks to Agents</a>
+      <a href="https://lzwjava.github.io/mis-course-en" data-i18n="footer.course2">Course Collection: Myopia, English, Kids, Digital Life</a>
+      <a href="mailto:lzwjava@gmail.com">lzwjava@gmail.com</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2025</span> <span data-i18n="brand.name">Truth Consulting</span></span>
+    <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+  </div>
+</footer>
+
+<noscript>
+  <p style="max-width:60ch;margin:24px auto;padding:0 24px">
+    This site works without JavaScript in English. Enable it for the Chinese version and the interactive list.
+  </p>
+</noscript>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

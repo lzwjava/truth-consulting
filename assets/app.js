@@ -11,12 +11,12 @@
 
   const META = {
     en: {
-      title: 'Truth Consulting — Just Ask, We Answer',
-      desc: 'A repair shop, but for questions. Myopia, phones, computers, servers, software, AI, IELTS and TOEFL, visas and travel. Short answers, quoted first, from 30 CNY per question. If we can\'t help, you don\'t pay.',
+      title: 'Truth Consulting — Digital Problems, Fixed',
+      desc: 'A repair shop for digital problems: phones, computers, software, servers, Wi-Fi, AI — plus myopia, IELTS and visas. Send screens, photos or logs; we diagnose it and fix it. Quoted first, from 30 CNY per problem. If we can\'t fix it, you don\'t pay.',
     },
     zh: {
-      title: '求真咨询 Truth Consulting — 问就是了，我们来答',
-      desc: '一家维修店，只不过修的是问题。近视、手机、电脑、服务器、软件、AI、雅思托福、签证与出行。短回答，先报价，每个问题 30 元起。帮不上，不收钱。',
+      title: '求真咨询 Truth Consulting — 数码问题，修到好',
+      desc: '一家维修店，只不过修的是问题。手机、电脑、软件、服务器、网络、AI，还有近视、雅思托福、签证与出行。发屏幕、照片或日志过来，我们定位问题并修好。先报价，每个问题 30 元起。修不好，不收钱。',
     },
   };
 
@@ -24,33 +24,33 @@
     'a11y.skip': '跳到正文',
 
     'brand.name': '求真咨询',
-    'brand.tag': '问就是了，我们来答',
+    'brand.tag': '数码问题，修到好',
 
     'nav.free': '免费资源',
-    'nav.problems': '能问什么',
+    'nav.problems': '能修什么',
     'nav.prices': '价格',
-    'nav.who': '谁在答',
+    'nav.who': '谁来修',
     'nav.why': '为什么选我们',
-    'nav.ask': '怎么问',
-    'nav.cta': '提个问题',
+    'nav.ask': '怎么开工',
+    'nav.cta': '说说哪里不对',
 
     'hero.badge': '一家维修店——只不过修的是问题',
-    'hero.t1': '问就是了。',
-    'hero.t2': '我们来答。',
+    'hero.t1': '把问题摆出来。',
+    'hero.t2': '我们修到好。',
     'hero.sub':
-      '今年度数又涨了？熬到下午眼镜就觉得太冲？笔记本风扇一直转，明明什么都没干？' +
-      'Docker 起不来，一次手抖的 rebase 把 git 历史弄没了？CUDA 说显存不够，可模型明明塞得下？' +
-      '总得有人看一眼，然后用大白话告诉你：到底哪里不对。',
-    'hero.cta1': '微信上问',
+      '手机卡在白苹果，笔记本风扇停不下来？软件装不上，Wi-Fi 每十分钟断一次，服务器凌晨两点挂了？' +
+      '把设备、屏幕或者报错发过来——我们找出真正的问题，然后动手修好。' +
+      '不是解释几句听起来对的答案，是让它真的能用。',
+    'hero.cta1': '微信上发过来',
     'hero.cta2': 'WhatsApp',
     'hero.cta3': '发邮件',
     'hero.p1': '每个问题 30 元起',
     'hero.p2': '先报价',
-    'hero.p3': '帮不上，不收钱',
+    'hero.p3': '修不好，不收钱',
 
     'ticket.label': '编号 0001',
-    'ticket.desc': '一个短问题。<br>一个短回答。',
-    'ticket.note': '纯文字 · 通常当天回复',
+    'ticket.desc': '一个问题进去。<br>修好能用出来。',
+    'ticket.note': '文字、照片、共享屏幕 · 当天回复',
     'ticket.stamp': '已付',
 
     'free.eyebrow': '付费之前，先免费看',
@@ -73,12 +73,12 @@
     'prices.n2.t': '广州上门 300 元起。',
     'prices.n2.d':
       '市内交通已含。设备不限：手机、笔记本、服务器、路由、NAS、游戏机、相机、显卡——同一套档位，同一套规则。',
-    'prices.n3.t': '帮不上忙，不收钱。',
+    'prices.n3.t': '修不好，不收钱。',
     'prices.n3.d': '任何档位都一样。没有例外，没有小字。',
 
-    'who.eyebrow': '谁在回答',
-    'who.title': '我，和我的实习生——都由我审过。',
-    'who.sub': '每条回答到你手上之前都被检查过。简单交代一下你在跟谁说话：',
+    'who.eyebrow': '谁来修',
+    'who.title': '我，和我的实习生——每个解决方案都由我把关。',
+    'who.sub': '每个诊断和修法，到你手上之前都被检查过。简单交代一下你在跟谁说话：',
     'who.name': '李智维',
     'who.role': '创始人 · 广州',
 
@@ -88,10 +88,10 @@
     'why.col1': '聊天机器人',
     'why.col2': '我们',
 
-    'ask.eyebrow': '怎么问',
+    'ask.eyebrow': '怎么开工',
     'ask.title': '把问题带来，我们看一眼。',
     'ask.contact.title': '发过来，两分钟的事。',
-    'ask.contact.sub': '我们回一个短回答和一个价格。你决定。',
+    'ask.contact.sub': '我们回一个诊断、怎么修，还有一个价格。你决定。',
     'ask.contact.m1': '微信、WhatsApp、腾讯会议、Zoom、Google Meet、电话——你手边开着哪个就用哪个。',
     'ask.contact.m2':
       '以上都支持共享屏幕。共享电脑、手机或平板，我们看到的就是你看到的。',
@@ -387,10 +387,10 @@
     {
       price: '30',
       usd: '≈ $4.2',
-      name: { en: 'One question', zh: '一个问题' },
+      name: { en: 'One problem', zh: '一个问题' },
       desc: {
-        en: 'One short question, one short answer. Text only, usually within a day.',
-        zh: '一个短问题，一个短回答。纯文字，通常当天回复。',
+        en: 'One specific problem: a diagnosis and the fix, in plain words. Text and photos, usually within a day.',
+        zh: '一个具体问题：说清楚哪里坏了，怎么修。文字和照片，通常当天回复。',
       },
     },
     {
@@ -409,7 +409,7 @@
       featured: true,
       badge: { en: 'Most common', zh: '最多人选' },
       desc: {
-        en: '30 minutes live — Tencent Meeting, WeChat call, Zoom, WhatsApp or phone — screen sharing from any device, plus text follow-ups until it works.',
+        en: '30 minutes live — Tencent Meeting, WeChat call, Zoom, WhatsApp or phone — screen sharing from any device. We stay on it, with text follow-ups, until it works.',
         zh: '实时 30 分钟——腾讯会议、微信通话、Zoom、WhatsApp 或电话——任意设备共享屏幕，之后文字跟进，直到搞定。',
       },
     },
@@ -418,7 +418,7 @@
       usd: '≈ $28',
       name: { en: 'Deep session', zh: '深度场' },
       desc: {
-        en: '60 minutes, for something that needs digging: logs, configs, trial and error, or rebuilding a whole environment.',
+        en: '60 minutes of hands-on fixing, for something that needs digging: logs, configs, trial and error, or rebuilding a whole environment.',
         zh: '60 分钟，适合要深挖的问题：日志、配置、反复试错，或者重建整套环境。',
       },
     },
@@ -427,7 +427,7 @@
       usd: '≈ $42–420',
       name: { en: 'Hard or long', zh: '难活、长活' },
       desc: {
-        en: 'Half-day scale work: hardware-level troubleshooting, data recovery attempts, GPU and driver surgery, AI and model work, single-board computers, or an on-site visit in Guangzhou.',
+        en: 'Half-day scale work: hardware-level repair, data recovery attempts, GPU and driver surgery, AI and model work, single-board computers, or an on-site visit in Guangzhou.',
         zh: '半天量级的工作：硬件级排查、数据恢复尝试、显卡和驱动的硬仗、AI 与模型、单板机，或广州上门。',
       },
     },
@@ -440,9 +440,9 @@
       us: { en: 'Your actual screen, logs, photos, device', zh: '你真实的屏幕、日志、照片、设备' },
     },
     {
-      label: { en: 'Answers', zh: '回答' },
+      label: { en: 'What you get', zh: '你拿到什么' },
       bot: { en: 'The general case, confidently', zh: '自信地讲一般情况' },
-      us: { en: 'Your specific case, checked', zh: '针对你的情况，核对过' },
+      us: { en: 'Your specific case — diagnosed and fixed', zh: '针对你的情况，定位并修好' },
     },
     {
       label: { en: "When it's wrong", zh: '出错的时候' },
@@ -456,13 +456,13 @@
     },
     {
       label: { en: 'Stops when', zh: '什么时候停' },
-      bot: { en: 'The answer sounds plausible', zh: '答案听起来像那么回事' },
+      bot: { en: 'The answer sounds plausible', zh: '说法听起来像那么回事' },
       us: { en: 'It actually works — or you don\u2019t pay', zh: '真的能用——不然不收钱' },
     },
     {
       label: { en: 'Accountability', zh: '责任' },
       bot: { en: 'None', zh: '没有' },
-      us: { en: 'A human checks every answer', zh: '每条回答都由人确认' },
+      us: { en: 'A human checks every diagnosis and fix', zh: '每个诊断和修法都由人确认' },
     },
     {
       label: { en: 'Local context', zh: '本地语境' },
@@ -494,10 +494,10 @@
       },
     },
     {
-      t: { en: 'One answer, not ten', zh: '给一个答案，不是十个' },
+      t: { en: 'One plan, not ten', zh: '给一个方案，不是十个' },
       d: {
-        en: 'A chatbot hands you options and leaves the judgment to you. We commit to a diagnosis and take responsibility for it.',
-        zh: '聊天机器人给你一堆选项，判断留给你自己做。我们给出一个诊断，并为它负责。',
+        en: 'A chatbot hands you options and leaves the judgment to you. We commit to a diagnosis, do the work, and stay until it actually runs.',
+        zh: '聊天机器人给你一堆选项，判断留给你自己做。我们给出一个诊断，动手去做，直到它真的跑起来。',
       },
     },
     {
@@ -531,7 +531,7 @@
     },
     {
       t: { en: 'Then a price', zh: '然后有个价' },
-      d: { en: 'We reply with a short answer and a price. You decide.', zh: '我们回一个短回答和一个价格。你决定。' },
+      d: { en: 'We reply with a diagnosis, a fix and a price. Then we do it.', zh: '我们回一个诊断、一个修法，还有一个价格。然后就动手。' },
     },
   ];
 

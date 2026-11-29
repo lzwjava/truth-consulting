@@ -328,8 +328,8 @@
       id: 'english', icon: '🗣',
       name: { en: 'English & exams', zh: '英语与考试' },
       desc: {
-        en: 'IELTS, TOEFL, TOEIC — and the boring daily habits that move the score.',
-        zh: '雅思、托福、托业——还有那些真正能提分的日常笨功夫。',
+        en: 'IELTS, TOEFL — and the boring daily habits that move the score.',
+        zh: '雅思、托福——还有那些真正能提分的日常笨功夫。',
       },
       items: [
         { en: "I'm stuck at IELTS 6.0. What actually moves me to 6.5?", zh: '雅思卡在 6 分，怎么才能上 6.5？' },
@@ -338,7 +338,6 @@
         { en: "What's the right answer order in IELTS reading?", zh: '雅思阅读，答题顺序怎么排？' },
         { en: 'Which TOEFL writing topics actually show up?', zh: '托福写作，真正会考的是哪些题？' },
         { en: 'How do I register for IELTS or TOEFL in Guangzhou?', zh: '在广州怎么报名雅思和托福？' },
-        { en: 'Is TOEIC enough, or do I still need TOEFL?', zh: '有托业够用吗，还是得考托福？' },
         { en: 'Can AI grade my IELTS writing, or is it just flattery?', zh: '让 AI 改雅思作文，是真有用还是只会夸我？' },
         { en: 'Why do subtitles make my listening worse?', zh: '看字幕为什么反而听不进去？' },
         { en: 'How many hours does it really take to learn a language?', zh: '学一门语言，到底要多少小时？' },

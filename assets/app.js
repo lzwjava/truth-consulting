@@ -12,11 +12,11 @@
   const META = {
     en: {
       title: 'Truth Consulting — Just Ask, We Answer',
-      desc: 'A repair shop, but for questions. Myopia, phones, computers, servers, software, AI, IELTS and TOEFL, visas and travel. Short answers, quoted first, from 10 CNY. If we can\'t help, you don\'t pay.',
+      desc: 'A repair shop, but for questions. Myopia, phones, computers, servers, software, AI, IELTS and TOEFL, visas and travel. Short answers, quoted first, from 30 CNY per question. If we can\'t help, you don\'t pay.',
     },
     zh: {
       title: '求真咨询 Truth Consulting — 问就是了，我们来答',
-      desc: '一家维修店，只不过修的是问题。近视、手机、电脑、服务器、软件、AI、雅思托福、签证与出行。短回答，先报价，10 元起。帮不上，不收钱。',
+      desc: '一家维修店，只不过修的是问题。近视、手机、电脑、服务器、软件、AI、雅思托福、签证与出行。短回答，先报价，每个问题 30 元起。帮不上，不收钱。',
     },
   };
 
@@ -44,7 +44,7 @@
     'hero.cta1': '微信上问',
     'hero.cta2': 'WhatsApp',
     'hero.cta3': '发邮件',
-    'hero.p1': '10 元起',
+    'hero.p1': '每个问题 30 元起',
     'hero.p2': '先报价',
     'hero.p3': '帮不上，不收钱',
 
@@ -66,7 +66,7 @@
       '一半的价值在于把问题说清楚，而这一半是免费的。',
 
     'prices.eyebrow': '价格',
-    'prices.title': '十块到三千，就这么简单。',
+    'prices.title': '三十块到三千，就这么简单。',
     'prices.sub': '决定价格的就两件事：要花多久，有多难。开工前先给你报价，报多少就付多少。价格以人民币计。',
     'prices.n1.t': '先报价，不搞意外。',
     'prices.n1.d': '复杂活儿先给书面固定报价。如果比预想的简单，就按更低一档收。',
@@ -383,8 +383,8 @@
 
   const PRICES = [
     {
-      price: '10',
-      usd: '≈ $1.4',
+      price: '30',
+      usd: '≈ $4.2',
       name: { en: 'One question', zh: '一个问题' },
       desc: {
         en: 'One short question, one short answer. Text only, usually within a day.',

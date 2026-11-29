@@ -144,7 +144,7 @@
       href: 'https://funlive.io/#/lives',
       domain: 'funlive.io',
       name: { en: 'FunLive', zh: 'FunLive 直播' },
-      stat: '150+',
+      stat: '100+',
       cap: {
         en: 'live sessions and replays — partly free to watch.',
         zh: '场直播和回放，部分免费看。',

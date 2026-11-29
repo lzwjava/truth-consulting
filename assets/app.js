@@ -99,6 +99,8 @@
     'ask.contact.whatsapp': 'WhatsApp',
     'ask.contact.phone': '电话',
     'ask.contact.email': '邮箱',
+    'ask.contact.qr': '二维码',
+    'ask.contact.qrCap': '扫码加我',
 
     'scope.eyebrow': '服务范围与合规',
     'scope.title': '什么接，什么不接。',
@@ -834,6 +836,28 @@
             ? (lang === 'zh' ? '已复制' : 'Copied')
             : (lang === 'zh' ? '请手动选择' : 'Select it manually');
           setTimeout(() => { status.textContent = ''; }, 2200);
+        }
+      });
+    }
+
+    /* WeChat QR: hover on desktop, tap to toggle on touch */
+    const trigger = $('#qr-trigger');
+    const qrToggle = $('#qr-toggle');
+    if (trigger && qrToggle) {
+      const setOpen = (open) => {
+        trigger.classList.toggle('is-open', open);
+        qrToggle.setAttribute('aria-expanded', String(open));
+      };
+      qrToggle.addEventListener('click', () => {
+        setOpen(!trigger.classList.contains('is-open'));
+      });
+      document.addEventListener('click', (e) => {
+        if (!trigger.contains(e.target) && e.target !== qrToggle) setOpen(false);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && trigger.classList.contains('is-open')) {
+          setOpen(false);
+          qrToggle.focus();
         }
       });
     }

@@ -220,10 +220,17 @@
         <div class="contact-lines">
           <div class="cline">
             <span class="clabel" data-i18n="ask.contact.wechat">WeChat</span>
-            <button type="button" class="cid" id="copy-wechat" data-copy="lzwjava">
-              <span>lzwjava</span>
-              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/></svg>
-            </button>
+            <span class="qr-trigger" id="qr-trigger">
+              <button type="button" class="cid" id="copy-wechat" data-copy="lzwjava">
+                <span>lzwjava</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4M5 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/></svg>
+              </button>
+              <span class="qr-pop" id="wechat-qr">
+                <img src="assets/wechat-qr.jpg" alt="WeChat QR code — scan to add lzwjava / 微信二维码" width="533" height="720" decoding="async">
+                <span class="qr-pop-cap" data-i18n="ask.contact.qrCap">Scan to add me</span>
+              </span>
+            </span>
+            <button type="button" class="qr-hint" id="qr-toggle" aria-expanded="false" aria-controls="wechat-qr" data-i18n="ask.contact.qr">QR code</button>
             <span class="cval" id="copy-status" role="status" aria-live="polite"></span>
           </div>
           <div class="cline">

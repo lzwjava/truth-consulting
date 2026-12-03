@@ -24,7 +24,7 @@
     'a11y.skip': '跳到正文',
 
     'brand.name': '求真咨询',
-    'brand.tag': '数码问题，修到好',
+    'brand.tag': 'AI、软件、信息问题，欢迎咨询',
 
     'nav.free': '免费资源',
     'nav.problems': '能修什么',
@@ -34,7 +34,7 @@
     'nav.ask': '怎么开工',
     'nav.cta': '说说哪里不对',
 
-    'hero.badge': '一家维修店——只不过修的是问题',
+    'hero.badge': '线上维修店——AI、软件、信息有问题，欢迎直接问',
     'hero.t1': '把问题摆出来。',
     'hero.t2': '我们修到好。',
     'hero.sub':

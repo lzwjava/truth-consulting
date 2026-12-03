@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "truth-consulting",
+  "compatibility_date": "2026-12-03",
+  // Static site only - no Worker script, just assets.
+  // No workers.dev subdomain - the site is served from its own domain via the
+  // existing zone route (domain/* -> truth-consulting).
+  "workers_dev": false,
+  // Workers static assets do NOT support an "exclude" option (wrangler
+  // rejects it), so "dist/" is assembled in CI from only the public files
+  // (see .github/workflows/deploy.yml). Never deploy "dist/" itself.
+  "assets": {
+    "directory": "./dist"
+  }
+}

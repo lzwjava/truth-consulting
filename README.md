@@ -24,6 +24,13 @@ Vercel, S3, or a plain Nginx directory. Nothing to compile.
 
 - GitHub Pages: push to a repo, then Settings → Pages → deploy from branch root.
 
+### Automatic deploy (Cloudflare Workers)
+
+`.github/workflows/deploy.yml` deploys the site on every push to `main`:
+it copies the public files into `dist/` and runs `wrangler deploy`
+(see `wrangler.jsonc`). Needs the `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID` secrets in the GitHub `prod` environment.
+
 ## What it does
 
 - **Bilingual** — `EN` / `中文` switch in the header. Choice is remembered in
